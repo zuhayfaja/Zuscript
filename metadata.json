@@ -1,0 +1,5 @@
+{
+  "name": "TubeScript PDF",
+  "description": "Extracts transcripts from YouTube videos using AI search and converts them to downloadable PDF documents.",
+  "requestFramePermissions": []
+}
